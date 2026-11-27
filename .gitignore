@@ -1,0 +1,7 @@
+﻿.env
+.venv/
+__pycache__/
+qdrant_storage/
+.qodo/
+.pytest_cache/
+.ruff_cache/
